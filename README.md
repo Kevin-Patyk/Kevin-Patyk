@@ -11,7 +11,7 @@
 ### Professional:
 
 * Am working as a machine learning engineer at [Cauchy](https://www.linkedin.com/company/cauchy-io/home/) 💻.
-* Working in improving my skills in Rust 🦀 by contributing to [Polars](https://github.com/pola-rs/polars/commits/main/?author=Kevin-Patyk) 🐻‍❄️.
+* Working in improving my skills in Rust 🦀 by contributing to [Polars](https://github.com/pola-rs/polars/pulls?q=author:Kevin-Patyk+is:merged) 🐻‍❄️.
 * Learning about GPU programming (CUDA) in Rust 🦀 using [cuda-oxide](https://github.com/NVIDIA/cuda-rust) through reading and [practical application](https://github.com/Kevin-Patyk/corrosion).
 
 <p align="center">
