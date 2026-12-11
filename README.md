@@ -27,7 +27,7 @@
     <img src="https://img.shields.io/badge/Polars-0075FF?style=for-the-badge&logo=polars&logoColor=white" alt="Polars" />
   </a>
   <a target="_blank" style="text-decoration: none; outline: none;">
-    <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
+    <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logoColor=white" alt="SQL" />
   </a>
   <a target="_blank" style="text-decoration: none; outline: none;">
     <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
@@ -41,11 +41,11 @@
   <a target="_blank" style="text-decoration: none; outline: none;">
     <img src="https://img.shields.io/badge/Databricks-FF3621?style=for-the-badge&logo=databricks&logoColor=white" alt="Databricks" />
   </a>
-  <a target="_blank" style="text-decoration: none; outline: none;">
-    <img src="https://img.shields.io/badge/R-276DC3?style=for-the-badge&logo=r&logoColor=white" alt="R" />
+    <a target="_blank" style="text-decoration: none; outline: none;">
+    <img src="https://img.shields.io/badge/CUDA-76B900?style=for-the-badge&logo=nvidia&logoColor=white" alt="CUDA" />
   </a>
   <a target="_blank" style="text-decoration: none; outline: none;">
-    <img src="https://img.shields.io/badge/RStudio-75AADB?style=for-the-badge&logo=rstudio&logoColor=white" alt="RStudio" />
+    <img src="https://img.shields.io/badge/R-276DC3?style=for-the-badge&logo=r&logoColor=white" alt="R" />
   </a>
 </p>
 
