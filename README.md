@@ -14,10 +14,6 @@
 * Working in improving my skills in Rust 🦀 by contributing to [Polars](https://github.com/pola-rs/polars/pulls?q=author:Kevin-Patyk+is:merged) 🐻‍❄️.
 * Learning about GPU programming (CUDA) in Rust 🦀 using [cuda-oxide](https://github.com/NVIDIA/cuda-rust) through reading and [practical application](https://github.com/Kevin-Patyk/corrosion).
 
-<p align="center">
-  <img src="https://mystickermania.com/cdn/stickers/memes/ketnipz-relaxing-cat-meme-512x512.png" alt="Ketnipz Relaxing Cat Meme" width="150" />
-</p>
-
 <h2 align="center">Tech Stack ⚙️</h2>
 
 <p align="center">
@@ -26,6 +22,9 @@
   </a>
   <a target="_blank" style="text-decoration: none; outline: none;">
     <img src="https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white" alt="Rust" />
+  </a>
+  <a target="_blank" style="text-decoration: none; outline: none;">
+    <img src="https://img.shields.io/badge/Polars-0075FF?style=for-the-badge&logo=polars&logoColor=white" alt="Polars" />
   </a>
   <a target="_blank" style="text-decoration: none; outline: none;">
     <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
@@ -40,6 +39,16 @@
     <img src="https://img.shields.io/badge/Apache_Spark-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white" alt="Apache Spark" />
   </a>
   <a target="_blank" style="text-decoration: none; outline: none;">
+    <img src="https://img.shields.io/badge/Databricks-FF3621?style=for-the-badge&logo=databricks&logoColor=white" alt="Databricks" />
+  </a>
+  <a target="_blank" style="text-decoration: none; outline: none;">
+    <img src="https://img.shields.io/badge/R-276DC3?style=for-the-badge&logo=r&logoColor=white" alt="R" />
+  </a>
+  <a target="_blank" style="text-decoration: none; outline: none;">
     <img src="https://img.shields.io/badge/RStudio-75AADB?style=for-the-badge&logo=rstudio&logoColor=white" alt="RStudio" />
   </a>
+</p>
+
+<p align="center">
+  <img src="https://mystickermania.com/cdn/stickers/memes/ketnipz-relaxing-cat-meme-512x512.png" alt="Ketnipz Relaxing Cat Meme" width="150" />
 </p>
